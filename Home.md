@@ -1,10 +1,10 @@
 <table style="width: 100%;">
   <tr>
     <td style="text-align: left;">
-      <img src="https://user-images.githubusercontent.com/12550831/235329063-7e8cd259-919c-4096-aef4-218a34da4056.png" width="250">
+      <img src="https://user-images.githubusercontent.com/12550831/235328650-db7de7be-6093-49df-bfb1-098b4ae660b4.png" width="450">
     </td>
     <td style="text-align: right;">
-      <img src="https://user-images.githubusercontent.com/12550831/235328650-db7de7be-6093-49df-bfb1-098b4ae660b4.png" width="250">
+      <img src="https://user-images.githubusercontent.com/12550831/235329063-7e8cd259-919c-4096-aef4-218a34da4056.png" width="450">
     </td>
   </tr>
 </table>
